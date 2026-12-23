@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>NC&amp;DAG</title>
+      <link>https://dkspence952.github.io/vault</link>
+      <description>Last 10 notes on NC&amp;DAG</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Grothendieck group of Quiver Representations</title>
+    <link>https://dkspence952.github.io/vault/knowledge/quiver-representations/basics-of-quiver-representations/grothendieck-group-of-quiver-representations</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/quiver-representations/basics-of-quiver-representations/grothendieck-group-of-quiver-representations</guid>
+    <description><![CDATA[ Grothendieck group of Quiver Representations Primary References: Secondary References: Definition Let Q = (V,E) be a quiver and W a representation. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 05:16:32 GMT</pubDate>
+  </item><item>
+    <title>Path Algebra</title>
+    <link>https://dkspence952.github.io/vault/knowledge/quiver-representations/basics-of-quiver-representations/path-algebra</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/quiver-representations/basics-of-quiver-representations/path-algebra</guid>
+    <description><![CDATA[ Path Algebra of a Quiver Primary References: Secondary References: Definition: Paths in a Quiver Definition: Paths in a Quiver Let Q be a quiver. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 05:16:32 GMT</pubDate>
+  </item><item>
+    <title>Quiver Representations</title>
+    <link>https://dkspence952.github.io/vault/knowledge/quiver-representations/basics-of-quiver-representations/quiver-representations</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/quiver-representations/basics-of-quiver-representations/quiver-representations</guid>
+    <description><![CDATA[ Quiver Representations Primary References: Secondary References: Definition: Quiver Representations Definition: Quiver Representation Let k be a commutative ring with unity and let Q=(Q_V,Q_E) be a quiver. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 05:16:32 GMT</pubDate>
+  </item><item>
+    <title>Quivers</title>
+    <link>https://dkspence952.github.io/vault/knowledge/quiver-representations/basics-of-quiver-representations/quivers</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/quiver-representations/basics-of-quiver-representations/quivers</guid>
+    <description><![CDATA[ Quivers Primary References: Secondary References: Definition: Quiver A quiver is a directed graph. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 05:16:32 GMT</pubDate>
+  </item><item>
+    <title>Sheaves on Topological Spaces</title>
+    <link>https://dkspence952.github.io/vault/knowledge/foundations-of-homological-algebra/categories-and-functors/sheaves-on-topological-spaces</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/foundations-of-homological-algebra/categories-and-functors/sheaves-on-topological-spaces</guid>
+    <description><![CDATA[ Primary References: Algebraic Geometry - Hartshorne, Algebraic Geometry I: Schemes - Gortz and Wedhorn. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 05:16:32 GMT</pubDate>
+  </item><item>
+    <title>Sites and Sheaves</title>
+    <link>https://dkspence952.github.io/vault/knowledge/foundations-of-homological-algebra/categories-and-functors/sites-and-sheaves</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/foundations-of-homological-algebra/categories-and-functors/sites-and-sheaves</guid>
+    <description><![CDATA[ Primary References: vistoliNotesGrothendieckTopologies2007 Secondary References: Presheaves Definition Let \mathcal{C} be a category. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 05:16:32 GMT</pubDate>
+  </item><item>
+    <title>Yoneda&#039;s Lemma</title>
+    <link>https://dkspence952.github.io/vault/knowledge/foundations-of-homological-algebra/categories-and-functors/yoneda's-lemma</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/foundations-of-homological-algebra/categories-and-functors/yoneda's-lemma</guid>
+    <description><![CDATA[ Yoneda’s Lemma Primary References: Secondary References: Let \mathcal{C} be a category, consider the category Set. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 05:16:32 GMT</pubDate>
+  </item><item>
+    <title>Monomorphisms and Epimorphisms</title>
+    <link>https://dkspence952.github.io/vault/knowledge/foundations-of-homological-algebra/categories-and-functors/monomorphisms-and-epimorphisms</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/foundations-of-homological-algebra/categories-and-functors/monomorphisms-and-epimorphisms</guid>
+    <description><![CDATA[ Monomorphisms and Epimorphisms Primary References: Secondary References: Definition: Monomorphisms and Epimorphisms A morphism f:X \to Y in a category is said to be a monomorphism if for all objects Z and all morphisms g_1,g_2: Z \to X, f\circ g_{1}=f\circ g_{2}\implies g_{1}=g_{2}. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 05:16:32 GMT</pubDate>
+  </item><item>
+    <title>Natural Transformations</title>
+    <link>https://dkspence952.github.io/vault/knowledge/foundations-of-homological-algebra/categories-and-functors/natural-transformations</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/foundations-of-homological-algebra/categories-and-functors/natural-transformations</guid>
+    <description><![CDATA[ Natural Transformations Primary References: Secondary References: Definition: Natural Transformations Definition: Natural Transformations Let F,G: \mathcal{C} \to \mathcal{D} be functors between categories \mathcal{C} and \mathcal{D}. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 05:16:32 GMT</pubDate>
+  </item><item>
+    <title>Hom Functor</title>
+    <link>https://dkspence952.github.io/vault/knowledge/foundations-of-homological-algebra/categories-and-functors/hom-functor</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/foundations-of-homological-algebra/categories-and-functors/hom-functor</guid>
+    <description><![CDATA[ Hom Functor Primary References: Secondary References: Homomorphism Functors Let \mathcal{C} be a category and let A and B be two objects in \mathcal{C}. ]]></description>
+    <pubDate>Wed, 23 Dec 2026 05:16:32 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
