@@ -6,65 +6,65 @@
       <description>Last 10 notes on NC&amp;DAG</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
-    <title>Knowledge Repository Home</title>
-    <link>https://dkspence952.github.io/vault/knowledge-repository-home</link>
-    <guid>https://dkspence952.github.io/vault/knowledge-repository-home</guid>
-    <description><![CDATA[ A Digital Textbook on Noncommutative Algebraic Geometry This vault is a personal knowledge base containing information centered around derived categories of algebraic varieties and other related approaches to noncommutative algebraic geometry. ]]></description>
-    <pubDate>Sun, 27 Dec 2026 03:07:08 GMT</pubDate>
+    <title>Bibliography</title>
+    <link>https://dkspence952.github.io/vault/bibliography</link>
+    <guid>https://dkspence952.github.io/vault/bibliography</guid>
+    <description><![CDATA[ Bibliography Huybrechts, Fourier–Mukai Transforms in Algebraic Geometry, Oxford Mathematical Monographs, Oxford University Press, 2006. ]]></description>
+    <pubDate>Sat, 26 Dec 2026 21:25:02 GMT</pubDate>
   </item><item>
-    <title>Yoneda Lemma</title>
-    <link>https://dkspence952.github.io/vault/knowledge/derived-categories/categories-functors-and-modules/yoneda-lemma</link>
-    <guid>https://dkspence952.github.io/vault/knowledge/derived-categories/categories-functors-and-modules/yoneda-lemma</guid>
-    <description><![CDATA[ Yoneda Lemma Primary References: Ferretti, Homological Methods in Commutative Algebra, §1.3 (Theorem 1.3.3, Remark 1.3.5); Görtz–Wedhorn, Algebraic Geometry I, Appendix A (A.2); Kashiwara–Schapira, Categories and Sheaves, §1.4, §2.7 Secondary References: Huybrechts, Fourier–Mukai Transforms in Algeb... ]]></description>
-    <pubDate>Sat, 26 Dec 2026 21:17:53 GMT</pubDate>
+    <title>Additive Structure of Number Rings</title>
+    <link>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/additive-structure-of-number-rings</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/additive-structure-of-number-rings</guid>
+    <description><![CDATA[ Additive Structure of Number Rings Primary References: Ferretti, Commutative Algebra, §6.1 (Proposition 6.1.1, Example 6.1.2, Proposition 6.1.3, Definitions 6.1.4–6.1.6, Propositions 6.1.7–6.1.8). ]]></description>
+    <pubDate>Sat, 26 Dec 2026 21:25:02 GMT</pubDate>
   </item><item>
-    <title>Natural Transformations</title>
-    <link>https://dkspence952.github.io/vault/knowledge/derived-categories/categories-functors-and-modules/natural-transformations</link>
-    <guid>https://dkspence952.github.io/vault/knowledge/derived-categories/categories-functors-and-modules/natural-transformations</guid>
-    <description><![CDATA[ Natural Transformations Primary References: Ferretti, Homological Methods in Commutative Algebra, §1.3 (Definition 1.3.1, Example 1.3.2, Definition 1.3.8, Definition 1.3.9, Proposition 1.3.10); Görtz–Wedhorn, Algebraic Geometry I, Appendix A (A.2); Görtz–Wedhorn, Algebraic Geometry II, Appendix F (F... ]]></description>
-    <pubDate>Sat, 26 Dec 2026 21:17:53 GMT</pubDate>
+    <title>Computing Prime Factorizations</title>
+    <link>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/computing-prime-factorizations</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/computing-prime-factorizations</guid>
+    <description><![CDATA[ Computing Prime Factorizations Primary References: Ferretti, Commutative Algebra, §6.1, §6.2 (Theorem 6.2.13), §6.6 (Theorem 6.6.1, Example 6.6.2). ]]></description>
+    <pubDate>Sat, 26 Dec 2026 21:25:02 GMT</pubDate>
   </item><item>
-    <title>Monads and Comonads</title>
-    <link>https://dkspence952.github.io/vault/knowledge/derived-categories/categories-functors-and-modules/monads-and-comonads</link>
-    <guid>https://dkspence952.github.io/vault/knowledge/derived-categories/categories-functors-and-modules/monads-and-comonads</guid>
-    <description><![CDATA[ Monads and Comonads Primary References: Ferretti, Homological Methods in Commutative Algebra, §1.5 (Proposition 1.5.1, unit and counit); Görtz–Wedhorn, Algebraic Geometry II, Appendix F (F.5) Secondary References: Mac Lane, Categories for the Working Mathematician, Ch. ]]></description>
-    <pubDate>Sat, 26 Dec 2026 21:17:53 GMT</pubDate>
+    <title>Cyclotomic Rings</title>
+    <link>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/cyclotomic-rings</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/cyclotomic-rings</guid>
+    <description><![CDATA[ Cyclotomic Rings Primary References: Ferretti, Commutative Algebra, §6.8 (Definitions 6.8.2, 6.8.9, Propositions 6.8.3, Corollary 6.8.4, Lemmas 6.8.5–6.8.6, Theorem 6.8.7, Theorem 6.8.8, Theorem 6.8.10). ]]></description>
+    <pubDate>Sat, 26 Dec 2026 21:25:02 GMT</pubDate>
   </item><item>
-    <title>Hom Functor</title>
-    <link>https://dkspence952.github.io/vault/knowledge/derived-categories/categories-functors-and-modules/hom-functor</link>
-    <guid>https://dkspence952.github.io/vault/knowledge/derived-categories/categories-functors-and-modules/hom-functor</guid>
-    <description><![CDATA[ Hom Functor Primary References: Ferretti, Homological Methods in Commutative Algebra, §1.3 (Theorem 1.3.3, Remark 1.3.5), §1.4, §1.5 (Example 1.5.7); Görtz–Wedhorn, Algebraic Geometry I, Appendix A (A.2) Secondary References: Huybrechts, Fourier–Mukai Transforms in Algebraic Geometry, §1.1 (Proposit... ]]></description>
-    <pubDate>Sat, 26 Dec 2026 21:17:53 GMT</pubDate>
+    <title>Discriminant and Ramification</title>
+    <link>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/discriminant-and-ramification</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/discriminant-and-ramification</guid>
+    <description><![CDATA[ Discriminant and Ramification Primary References: Ferretti, Commutative Algebra, §6.5 (Theorem 6.5.1, Example 6.5.2), §6.1 (Definition 6.1.4, Example 6.1.2), §4.2 (Definition 4.2.6, Proposition 4.2.10), §6.2 (Definition 6.2.3). ]]></description>
+    <pubDate>Sat, 26 Dec 2026 21:25:02 GMT</pubDate>
   </item><item>
-    <title>Kan Extensions</title>
-    <link>https://dkspence952.github.io/vault/knowledge/derived-categories/categories-functors-and-modules/kan-extensions</link>
-    <guid>https://dkspence952.github.io/vault/knowledge/derived-categories/categories-functors-and-modules/kan-extensions</guid>
-    <description><![CDATA[ Kan Extensions Primary References: Ferretti, Homological Methods in Commutative Algebra, §1.4 (limits and colimits), §1.5 (adjoint pairs); Kashiwara–Schapira, Categories and Sheaves, §2.3, §2.5 Secondary References: Riehl, Category Theory in Context, §6.1–6.2; Mac Lane, Categories for the Working Ma... ]]></description>
-    <pubDate>Sat, 26 Dec 2026 21:17:53 GMT</pubDate>
+    <title>Galois Extensions of Dedekind Rings</title>
+    <link>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/galois-extensions-of-dedekind-rings</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/galois-extensions-of-dedekind-rings</guid>
+    <description><![CDATA[ Galois Extensions of Dedekind Rings Primary References: Ferretti, Commutative Algebra, §6.4 (Proposition 6.4.1, Definition 6.4.2, Remarks 6.4.3–6.4.4, Proposition 6.4.5, Proposition 6.4.6, Corollaries 6.4.7–6.4.8). ]]></description>
+    <pubDate>Sat, 26 Dec 2026 21:25:02 GMT</pubDate>
   </item><item>
-    <title>Colimits and Limits of Functors</title>
-    <link>https://dkspence952.github.io/vault/knowledge/derived-categories/categories-functors-and-modules/colimits-and-limits-of-functors</link>
-    <guid>https://dkspence952.github.io/vault/knowledge/derived-categories/categories-functors-and-modules/colimits-and-limits-of-functors</guid>
-    <description><![CDATA[ Colimits and Limits of Functors Primary References: Ferretti, Homological Methods in Commutative Algebra, §1.4 (Definition 1.4.1, Proposition 1.4.3, Definition 1.4.5 and following), §1.5 (Example 1.5.7); Görtz–Wedhorn, Algebraic Geometry I, Appendix A (A.3); Görtz–Wedhorn, Algebraic Geometry II, App... ]]></description>
-    <pubDate>Sat, 26 Dec 2026 21:17:53 GMT</pubDate>
+    <title>Geometry of Ideal Lattices</title>
+    <link>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/geometry-of-ideal-lattices</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/geometry-of-ideal-lattices</guid>
+    <description><![CDATA[ Geometry of Ideal Lattices Primary References: Ferretti, Commutative Algebra, §6.7 (Remark 6.7.1, Theorem 6.7.2, Proposition 6.7.3, Corollaries 6.7.4–6.7.5, Theorems 6.7.6, 6.7.8, Definition 6.7.7, Lemma 6.7.9). ]]></description>
+    <pubDate>Sat, 26 Dec 2026 21:25:02 GMT</pubDate>
   </item><item>
-    <title>Categories</title>
-    <link>https://dkspence952.github.io/vault/knowledge/derived-categories/categories-functors-and-modules/categories</link>
-    <guid>https://dkspence952.github.io/vault/knowledge/derived-categories/categories-functors-and-modules/categories</guid>
-    <description><![CDATA[ Categories Primary References: Ferretti, Homological Methods in Commutative Algebra, §1.1 (Definition 1.1.1, Definition 1.1.3, Example 1.1.4, Definition 1.1.11), §1.2; Görtz–Wedhorn, Algebraic Geometry I, Appendix A (A.1); Görtz–Wedhorn, Algebraic Geometry II, Appendix F (F.2); Kashiwara–Schapira, C... ]]></description>
-    <pubDate>Sat, 26 Dec 2026 21:17:53 GMT</pubDate>
+    <title>Prime Extensions in Dedekind Rings</title>
+    <link>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/prime-extensions-in-dedekind-rings</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/prime-extensions-in-dedekind-rings</guid>
+    <description><![CDATA[ Prime Extensions in Dedekind Rings Primary References: Ferretti, Commutative Algebra, §6.3 (Proposition 6.3.1, Theorem 6.3.2). ]]></description>
+    <pubDate>Sat, 26 Dec 2026 21:25:02 GMT</pubDate>
   </item><item>
-    <title>Category Theory Basics</title>
-    <link>https://dkspence952.github.io/vault/knowledge/derived-categories/categories-functors-and-modules/category-theory-basics</link>
-    <guid>https://dkspence952.github.io/vault/knowledge/derived-categories/categories-functors-and-modules/category-theory-basics</guid>
-    <description><![CDATA[ Category Theory Basics Primary References: Hulek, Chapter 1, §1.2, Definitions 1.52, 1.54, 1.58, 1.59, 1.60, Examples 1.53, 1.55, 1.56, 1.57; Clader–Ross, Chapter 4, §4.2–4.4, Propositions 4.13, 4.17, Theorem 4.22 (functoriality, full faithfulness and equivalence of categories). ]]></description>
-    <pubDate>Sat, 26 Dec 2026 21:17:53 GMT</pubDate>
+    <title>Prime Extensions in Number Rings</title>
+    <link>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/prime-extensions-in-number-rings</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/prime-extensions-in-number-rings</guid>
+    <description><![CDATA[ Prime Extensions in Number Rings Primary References: Ferretti, Commutative Algebra, §6.2 (Remark 6.2.1, Proposition 6.2.2, Definitions 6.2.3, 6.2.5, Remark 6.2.4, Proposition 6.2.7, Proposition 6.2.9, Theorem 6.2.10, Lemma 6.2.11, Proposition 6.2.12, Theorem 6.2.13). ]]></description>
+    <pubDate>Sat, 26 Dec 2026 21:25:02 GMT</pubDate>
   </item><item>
-    <title>Triangles in Additive Categories</title>
-    <link>https://dkspence952.github.io/vault/knowledge/derived-categories/abelian-and-triangulated-categories/triangles-in-additive-categories</link>
-    <guid>https://dkspence952.github.io/vault/knowledge/derived-categories/abelian-and-triangulated-categories/triangles-in-additive-categories</guid>
-    <description><![CDATA[ Triangles in Additive Categories Primary References: Huybrechts, Fourier–Mukai Transforms in Algebraic Geometry, §1.2; Görtz–Wedhorn, Algebraic Geometry II, Appendix F.26–F.27. ]]></description>
-    <pubDate>Sat, 26 Dec 2026 21:17:53 GMT</pubDate>
+    <title>Artin Tate Finite Generation</title>
+    <link>https://dkspence952.github.io/vault/knowledge/abstract-algebra/commutative-algebra/artin-tate-finite-generation</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/abstract-algebra/commutative-algebra/artin-tate-finite-generation</guid>
+    <description><![CDATA[ Artin Tate Finite Generation Primary References: Eisenbud, Commutative Algebra with a View Toward Algebraic Geometry, §4.6, Exercise 4.32, especially the Artin–Tate theorem and the coefficient-ring sketch following its statement. ]]></description>
+    <pubDate>Sat, 26 Dec 2026 21:25:02 GMT</pubDate>
   </item>
     </channel>
   </rss>
