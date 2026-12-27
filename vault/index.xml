@@ -6,65 +6,65 @@
       <description>Last 10 notes on NC&amp;DAG</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
-    <title>Bibliography</title>
-    <link>https://dkspence952.github.io/vault/bibliography</link>
-    <guid>https://dkspence952.github.io/vault/bibliography</guid>
-    <description><![CDATA[ Bibliography Huybrechts, Fourier–Mukai Transforms in Algebraic Geometry, Oxford Mathematical Monographs, Oxford University Press, 2006. ]]></description>
-    <pubDate>Sat, 26 Dec 2026 21:25:02 GMT</pubDate>
+    <title>Graded First Order Embedded Deformations</title>
+    <link>https://dkspence952.github.io/vault/knowledge/stacks-and-moduli/first-and-higher-order-deformations/graded-first-order-embedded-deformations</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/stacks-and-moduli/first-and-higher-order-deformations/graded-first-order-embedded-deformations</guid>
+    <description><![CDATA[ Graded First Order Embedded Deformations Primary References: Eisenbud, Commutative Algebra with a View Toward Algebraic Geometry, §6.6, Exercise 6.12(e,g), with the general construction in Exercise 6.12(a–d). ]]></description>
+    <pubDate>Sun, 27 Dec 2026 14:28:23 GMT</pubDate>
   </item><item>
-    <title>Additive Structure of Number Rings</title>
-    <link>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/additive-structure-of-number-rings</link>
-    <guid>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/additive-structure-of-number-rings</guid>
-    <description><![CDATA[ Additive Structure of Number Rings Primary References: Ferretti, Commutative Algebra, §6.1 (Proposition 6.1.1, Example 6.1.2, Proposition 6.1.3, Definitions 6.1.4–6.1.6, Propositions 6.1.7–6.1.8). ]]></description>
-    <pubDate>Sat, 26 Dec 2026 21:25:02 GMT</pubDate>
+    <title>Barr Comparison for Andre-Quillen Homology</title>
+    <link>https://dkspence952.github.io/vault/knowledge/stacks-and-moduli/deformation-theory-formal-moduli-and-hulls/barr-comparison-for-andre-quillen-homology</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/stacks-and-moduli/deformation-theory-formal-moduli-and-hulls/barr-comparison-for-andre-quillen-homology</guid>
+    <description><![CDATA[ Barr Comparison for Andre-Quillen Homology Primary References: Weibel, An Introduction to Homological Algebra, §8.8.1, Barr’s Theorem 8.8.7 and Preview 8.8.8. ]]></description>
+    <pubDate>Sun, 27 Dec 2026 14:28:23 GMT</pubDate>
   </item><item>
-    <title>Computing Prime Factorizations</title>
-    <link>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/computing-prime-factorizations</link>
-    <guid>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/computing-prime-factorizations</guid>
-    <description><![CDATA[ Computing Prime Factorizations Primary References: Ferretti, Commutative Algebra, §6.1, §6.2 (Theorem 6.2.13), §6.6 (Theorem 6.6.1, Example 6.6.2). ]]></description>
-    <pubDate>Sat, 26 Dec 2026 21:25:02 GMT</pubDate>
+    <title>Andre-Quillen Homology and Cohomology</title>
+    <link>https://dkspence952.github.io/vault/knowledge/stacks-and-moduli/deformation-theory-formal-moduli-and-hulls/andre-quillen-homology-and-cohomology</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/stacks-and-moduli/deformation-theory-formal-moduli-and-hulls/andre-quillen-homology-and-cohomology</guid>
+    <description><![CDATA[ Andre-Quillen Homology and Cohomology Primary References: Weibel, An Introduction to Homological Algebra, §8.8, especially Definitions 8.8.2, Exercises 8.8.3–8.8.9, and 8.8.3–8.8.6. ]]></description>
+    <pubDate>Sun, 27 Dec 2026 14:28:23 GMT</pubDate>
   </item><item>
-    <title>Cyclotomic Rings</title>
-    <link>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/cyclotomic-rings</link>
-    <guid>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/cyclotomic-rings</guid>
-    <description><![CDATA[ Cyclotomic Rings Primary References: Ferretti, Commutative Algebra, §6.8 (Definitions 6.8.2, 6.8.9, Propositions 6.8.3, Corollary 6.8.4, Lemmas 6.8.5–6.8.6, Theorem 6.8.7, Theorem 6.8.8, Theorem 6.8.10). ]]></description>
-    <pubDate>Sat, 26 Dec 2026 21:25:02 GMT</pubDate>
+    <title>Cyclic and Modular Group Algebras</title>
+    <link>https://dkspence952.github.io/vault/knowledge/representation-theory/representations-of-algebras-and-groups/cyclic-and-modular-group-algebras</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/representation-theory/representations-of-algebras-and-groups/cyclic-and-modular-group-algebras</guid>
+    <description><![CDATA[ Cyclic and Modular Group Algebras Primary References: Grillet, Abstract Algebra, 2nd ed., Chapter IX, §7, Exercises 1, 3, 5, and 10–16. ]]></description>
+    <pubDate>Sun, 27 Dec 2026 14:28:23 GMT</pubDate>
   </item><item>
-    <title>Discriminant and Ramification</title>
-    <link>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/discriminant-and-ramification</link>
-    <guid>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/discriminant-and-ramification</guid>
-    <description><![CDATA[ Discriminant and Ramification Primary References: Ferretti, Commutative Algebra, §6.5 (Theorem 6.5.1, Example 6.5.2), §6.1 (Definition 6.1.4, Example 6.1.2), §4.2 (Definition 4.2.6, Proposition 4.2.10), §6.2 (Definition 6.2.3). ]]></description>
-    <pubDate>Sat, 26 Dec 2026 21:25:02 GMT</pubDate>
+    <title>Finite Group Orbit Polynomials and Prime Transitivity</title>
+    <link>https://dkspence952.github.io/vault/knowledge/representation-theory/representations-of-algebras-and-groups/finite-group-orbit-polynomials-and-prime-transitivity</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/representation-theory/representations-of-algebras-and-groups/finite-group-orbit-polynomials-and-prime-transitivity</guid>
+    <description><![CDATA[ Finite Group Orbit Polynomials and Prime Transitivity Primary References: Eisenbud, Commutative Algebra with a View Toward Algebraic Geometry, §13.4, Exercises 13.2–13.4, especially Theorem 13.17 and Proposition 13.10′. ]]></description>
+    <pubDate>Sun, 27 Dec 2026 14:28:23 GMT</pubDate>
   </item><item>
-    <title>Galois Extensions of Dedekind Rings</title>
-    <link>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/galois-extensions-of-dedekind-rings</link>
-    <guid>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/galois-extensions-of-dedekind-rings</guid>
-    <description><![CDATA[ Galois Extensions of Dedekind Rings Primary References: Ferretti, Commutative Algebra, §6.4 (Proposition 6.4.1, Definition 6.4.2, Remarks 6.4.3–6.4.4, Proposition 6.4.5, Proposition 6.4.6, Corollaries 6.4.7–6.4.8). ]]></description>
-    <pubDate>Sat, 26 Dec 2026 21:25:02 GMT</pubDate>
+    <title>Algebraic Integers in Character Theory</title>
+    <link>https://dkspence952.github.io/vault/knowledge/representation-theory/representations-of-algebras-and-groups/algebraic-integers-in-character-theory</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/representation-theory/representations-of-algebras-and-groups/algebraic-integers-in-character-theory</guid>
+    <description><![CDATA[ Algebraic Integers in Character Theory Primary References: Grillet, Abstract Algebra, 2nd ed., Chapter IX, §7, Lemma 7.7; §8, Exercises 1, 3–4, and 8–9; §9, Proposition 9.1, Lemma 9.2, and Exercise 5. ]]></description>
+    <pubDate>Sun, 27 Dec 2026 14:28:23 GMT</pubDate>
   </item><item>
-    <title>Geometry of Ideal Lattices</title>
-    <link>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/geometry-of-ideal-lattices</link>
-    <guid>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/geometry-of-ideal-lattices</guid>
-    <description><![CDATA[ Geometry of Ideal Lattices Primary References: Ferretti, Commutative Algebra, §6.7 (Remark 6.7.1, Theorem 6.7.2, Proposition 6.7.3, Corollaries 6.7.4–6.7.5, Theorems 6.7.6, 6.7.8, Definition 6.7.7, Lemma 6.7.9). ]]></description>
-    <pubDate>Sat, 26 Dec 2026 21:25:02 GMT</pubDate>
+    <title>Whitehead Lemmas and Levi Decomposition</title>
+    <link>https://dkspence952.github.io/vault/knowledge/representation-theory/lie-groups-and-lie-algebras/whitehead-lemmas-and-levi-decomposition</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/representation-theory/lie-groups-and-lie-algebras/whitehead-lemmas-and-levi-decomposition</guid>
+    <description><![CDATA[ Whitehead Lemmas and Levi Decomposition Primary References: Weibel, An Introduction to Homological Algebra, §7.8, especially Cartan’s Criterion 7.8.4, Structure Theorem 7.8.5, Casimir Operator 7.8.8, Theorem 7.8.9, Whitehead’s Lemmas 7.8.10 and 7.8.12, Weyl’s Theorem 7.8.11, and Levi’s Theorem 7.8.1... ]]></description>
+    <pubDate>Sun, 27 Dec 2026 14:28:23 GMT</pubDate>
   </item><item>
-    <title>Prime Extensions in Dedekind Rings</title>
-    <link>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/prime-extensions-in-dedekind-rings</link>
-    <guid>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/prime-extensions-in-dedekind-rings</guid>
-    <description><![CDATA[ Prime Extensions in Dedekind Rings Primary References: Ferretti, Commutative Algebra, §6.3 (Proposition 6.3.1, Theorem 6.3.2). ]]></description>
-    <pubDate>Sat, 26 Dec 2026 21:25:02 GMT</pubDate>
+    <title>Universal Central Extensions of Lie Algebras</title>
+    <link>https://dkspence952.github.io/vault/knowledge/representation-theory/lie-groups-and-lie-algebras/universal-central-extensions-of-lie-algebras</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/representation-theory/lie-groups-and-lie-algebras/universal-central-extensions-of-lie-algebras</guid>
+    <description><![CDATA[ Universal Central Extensions of Lie Algebras Primary References: Weibel, An Introduction to Homological Algebra, §7.9, Construction 7.9.1 through Corollary 7.9.5 and Exercises 7.9.1–7.9.2. ]]></description>
+    <pubDate>Sun, 27 Dec 2026 14:28:23 GMT</pubDate>
   </item><item>
-    <title>Prime Extensions in Number Rings</title>
-    <link>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/prime-extensions-in-number-rings</link>
-    <guid>https://dkspence952.github.io/vault/knowledge/abstract-algebra/arithmetic-of-number-rings/prime-extensions-in-number-rings</guid>
-    <description><![CDATA[ Prime Extensions in Number Rings Primary References: Ferretti, Commutative Algebra, §6.2 (Remark 6.2.1, Proposition 6.2.2, Definitions 6.2.3, 6.2.5, Remark 6.2.4, Proposition 6.2.7, Proposition 6.2.9, Theorem 6.2.10, Lemma 6.2.11, Proposition 6.2.12, Theorem 6.2.13). ]]></description>
-    <pubDate>Sat, 26 Dec 2026 21:25:02 GMT</pubDate>
+    <title>Lie Algebra Homology and Cohomology</title>
+    <link>https://dkspence952.github.io/vault/knowledge/representation-theory/lie-groups-and-lie-algebras/lie-algebra-homology-and-cohomology</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/representation-theory/lie-groups-and-lie-algebras/lie-algebra-homology-and-cohomology</guid>
+    <description><![CDATA[ Lie Algebra Homology and Cohomology Primary References: Weibel, An Introduction to Homological Algebra, §§7.2–7.4, especially Definition 7.2.2, Proposition 7.2.4, Corollary 7.2.5, Corollary 7.3.6, Theorem 7.4.1, Lemma 7.4.6, and Theorem 7.4.7. ]]></description>
+    <pubDate>Sun, 27 Dec 2026 14:28:23 GMT</pubDate>
   </item><item>
-    <title>Artin Tate Finite Generation</title>
-    <link>https://dkspence952.github.io/vault/knowledge/abstract-algebra/commutative-algebra/artin-tate-finite-generation</link>
-    <guid>https://dkspence952.github.io/vault/knowledge/abstract-algebra/commutative-algebra/artin-tate-finite-generation</guid>
-    <description><![CDATA[ Artin Tate Finite Generation Primary References: Eisenbud, Commutative Algebra with a View Toward Algebraic Geometry, §4.6, Exercise 4.32, especially the Artin–Tate theorem and the coefficient-ring sketch following its statement. ]]></description>
-    <pubDate>Sat, 26 Dec 2026 21:25:02 GMT</pubDate>
+    <title>Hochschild Serre Spectral Sequence for Lie Algebras</title>
+    <link>https://dkspence952.github.io/vault/knowledge/representation-theory/lie-groups-and-lie-algebras/hochschild-serre-spectral-sequence-for-lie-algebras</link>
+    <guid>https://dkspence952.github.io/vault/knowledge/representation-theory/lie-groups-and-lie-algebras/hochschild-serre-spectral-sequence-for-lie-algebras</guid>
+    <description><![CDATA[ Hochschild Serre Spectral Sequence for Lie Algebras Primary References: Weibel, An Introduction to Homological Algebra, §7.5, Lemma 7.5.1, Theorem 7.5.2, Low Degree Terms 7.5.3, and Exercise 7.5.3. ]]></description>
+    <pubDate>Sun, 27 Dec 2026 14:28:23 GMT</pubDate>
   </item>
     </channel>
   </rss>
